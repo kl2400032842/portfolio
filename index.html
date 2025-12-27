@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Gowthami Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="logo">Gowthami</div>
+
+  <ul class="nav-links">
+    <li><a href="#home" class="nav-item active">Dashboard</a></li>
+    <li><a href="#about" class="nav-item">About</a></li>
+    <li><a href="#skills" class="nav-item">Skills</a></li>
+    <li><a href="#projects" class="nav-item">Projects</a></li>
+    <li><a href="#contact" class="nav-item">Contact</a></li>
+  </ul>
+
+  <i class="fa-solid fa-lightbulb" id="themeToggle"></i>
+</nav>
+
+<!-- HERO -->
+<section id="home" class="hero">
+  <div class="hero-content">
+    <h1>Hi, I'm Gowthami</h1>
+    <p>A enthusiastic and passionate learner</p>
+    <button id="goProjects">View Projects</button>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<!-- ABOUT -->
+<section id="about" class="about">
+  <h2>About Me</h2>
+
+  <div class="about-content">
+    <p>
+     Hi! I’m Mendu Gowthami, a Computer Science student from KL University. I’m passionate about exploring all areas of computer science, including data structures & algorithms, object-oriented programming, and core subjects.
+
+I’m currently learning Full Stack Development and have a strong interest in cybersecurity basics, data science, and cloud technologies. I enjoy solving problems, building projects, and experimenting with new technologies, and I’m always eager to grow my skills and take on challenges.
+    </p>
+
+    <p>
+      I have a good understanding of core computer science subjects like
+      DBMS and Operating Systems, and I am currently learning Computer
+      Networks and backend development.
+    </p>
+  </div>
+</section>
+
+
+
+<!-- SKILLS -->
+<section id="skills" class="skills">
+  <h2>Skills</h2>
+
+  <div class="skills-grid">
+
+    <div class="skill-card">
+      <h3>Programming Languages</h3>
+      <p>Java, C, JavaScript, Python (Basics)</p>
+    </div>
+
+    <div class="skill-card">
+      <h3>Web Development</h3>
+      <p>HTML, CSS, JavaScript</p>
+    </div>
+
+    <div class="skill-card">
+      <h3>Core Subjects</h3>
+      <p>
+        DBMS, Operating Systems,<br>
+        Computer Networks (Learning)
+      </p>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- PROJECTS -->
+<section id="projects" class="projects">
+  <h2>Projects</h2>
+
+  <div class="project-grid">
+    <div class="project-card">
+      <img src="images/handloom.jpg" alt="Handlooms Hub">
+      <h3>Handlooms Hub</h3>
+      <p>Frontend website using HTML, CSS, and JavaScript.</p>
+
+      <div class="project-links">
+        <a href="https://github.com/Nikitha31829/handloomhub_full" target="_blank">
+          <i class="fa-brands fa-github"></i> GitHub
+        </a>
+        <a href="https://handloomhub.netlify.app/" target="_blank">
+          <i class="fa-solid fa-globe"></i> Live
+        </a>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <img src="images/portfolio.jpg" alt="Portfolio">
+      <h3>Personal Portfolio</h3>
+      <p>Responsive portfolio with dashboard navigation and dark mode.</p><div class="project-links">
+        <a href="https://github.com/kl2400032842/portfolio" target="_blank">
+          <i class="fa-brands fa-github"></i> GitHub
+        </a>
+        <a href="#" onclick="location.reload();">Reload this page</a>
+          <i class="fa-solid fa-globe"></i> Live
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <h2>Contact Me</h2>
+
+  <form id="contactForm">
+
+    <input type="text" id="name" placeholder="Your Name">
+    <small class="error" id="nameError"></small>
+
+    <input type="email" id="email" placeholder="Your Email">
+    <small class="error" id="emailError"></small>
+
+    <textarea id="message" placeholder="Your Message"></textarea>
+    <small class="error" id="messageError"></small>
+
+    <button type="submit">Send Message</button>
+  </form>
+</section>
+
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2025 Gowthami. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
